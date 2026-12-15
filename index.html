@@ -1,0 +1,874 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Machine Learning Assignment Packages — @WHOISASSIGNMENT</title>
+  <meta name="description" content="Machine Learning Assignment Packages — Only Project (NPR 4,000), Project + Report & Presentation (NPR 8,000), and Full + Web App (NPR 12,000). Enquire on Telegram @WHOISASSIGNMENT." />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body class="m-0 p-0 antialiased">
+  <div id="app" class="neu-app min-h-screen" data-mode="light">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-11">
+
+      <!-- Top Header -->
+      <header class="flex flex-col md:flex-row md:items-center md:justify-between gap-5 mb-8 sm:mb-10">
+        <div class="min-w-0">
+          <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full neu-inset-sm mb-3">
+            <span class="w-2 h-2 rounded-full" style="background: var(--accent);"></span>
+            <span class="text-xs font-medium tracking-wide" style="color: var(--ink-secondary);">
+              Machine Learning Coursework
+            </span>
+          </div>
+          <h1 class="text-2xl sm:text-3xl font-semibold tracking-tight leading-tight" style="color: var(--ink);">
+            Assignment Packages
+          </h1>
+          <p class="mt-1.5 text-sm leading-relaxed max-w-xl" style="color: var(--ink-secondary);">
+            Three clear options — from a clean, runnable ML notebook to a complete report, slides, and live web app.
+          </p>
+        </div>
+
+        <!-- Direct Telegram Pill, QR Trigger & Clay Theme Switch -->
+        <div class="flex flex-wrap items-center gap-3 shrink-0">
+          <div class="neu-raised-sm rounded-2xl p-1.5 flex items-center gap-1.5">
+            <a
+              id="headerTgLink"
+              href="https://t.me/WHOISASSIGNMENT"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center gap-2 px-3 py-2 rounded-xl text-xs font-medium transition-colors"
+              style="color: var(--ink);"
+              title="Message @WHOISASSIGNMENT on Telegram"
+            >
+              <svg class="w-4 h-4 shrink-0" style="color: var(--accent);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 2L11 13"></path>
+                <path d="M22 2l-7 20-4-9-9-4 20-7z"></path>
+              </svg>
+              <span class="font-semibold">@WHOISASSIGNMENT</span>
+            </a>
+            <button
+              id="copyHandleBtn"
+              type="button"
+              class="neu-inset-sm px-2.5 py-2 rounded-xl text-xs font-medium inline-flex items-center gap-1.5 cursor-pointer"
+              style="color: var(--ink-secondary);"
+              aria-label="Copy Telegram handle @WHOISASSIGNMENT"
+            >
+              <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+              </svg>
+              <span id="copyLabel">Copy</span>
+            </button>
+          </div>
+
+          <button
+            id="openQrModalBtn"
+            type="button"
+            class="neu-btn h-11 px-3.5 rounded-2xl inline-flex items-center justify-center gap-2 text-xs font-semibold cursor-pointer"
+            aria-label="Show Telegram QR Code"
+            title="Show Telegram QR Code"
+          >
+            <svg class="w-4 h-4" style="color: var(--accent);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="3" width="7" height="7" rx="1"></rect>
+              <rect x="14" y="3" width="7" height="7" rx="1"></rect>
+              <rect x="3" y="14" width="7" height="7" rx="1"></rect>
+              <path d="M14 14h3v3h-3z"></path>
+              <path d="M20 14v3h-3"></path>
+              <path d="M14 20h7"></path>
+            </svg>
+            <span>QR</span>
+          </button>
+
+          <button
+            id="modeToggle"
+            type="button"
+            class="neu-btn w-11 h-11 rounded-2xl inline-flex items-center justify-center cursor-pointer"
+            aria-label="Switch light or dark clay surface"
+            title="Switch surface tone"
+          >
+            <svg id="iconMoon" class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+            <svg id="iconSun" class="w-4 h-4 hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="5"></circle>
+              <line x1="12" y1="1" x2="12" y2="3"></line>
+              <line x1="12" y1="21" x2="12" y2="23"></line>
+              <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+              <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+              <line x1="1" y1="12" x2="3" y2="12"></line>
+              <line x1="21" y1="12" x2="23" y2="12"></line>
+              <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+              <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+            </svg>
+          </button>
+        </div>
+      </header>
+
+      <!-- Segmented View Toggle -->
+      <div class="flex flex-wrap items-center justify-between gap-4 mb-7">
+        <div id="viewSwitch" class="seg-track neu-inset w-full sm:w-auto sm:min-w-[260px]" data-view="cards" role="tablist" aria-label="Display mode">
+          <span class="seg-thumb" aria-hidden="true"></span>
+          <button
+            type="button"
+            role="tab"
+            aria-selected="true"
+            data-target="cards"
+            class="seg-btn px-5 py-2.5 text-xs font-semibold cursor-pointer rounded-xl"
+            style="color: var(--ink);"
+          >
+            Packages
+          </button>
+          <button
+            type="button"
+            role="tab"
+            aria-selected="false"
+            data-target="compare"
+            class="seg-btn px-5 py-2.5 text-xs font-semibold cursor-pointer rounded-xl"
+            style="color: var(--ink-muted);"
+          >
+            Compare All
+          </button>
+        </div>
+
+        <p class="text-xs" style="color: var(--ink-muted);">
+          Select a package to pre-fill your Telegram enquiry or scan the QR below.
+        </p>
+      </div>
+
+      <!-- CARDS VIEW -->
+      <main id="cardsView" class="view-panel">
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-7 items-stretch">
+
+          <!-- Package 1 -->
+          <article
+            class="pkg-card neu-raised rounded-[28px] p-6 flex flex-col justify-between"
+            data-pkg="1"
+            data-selected="false"
+            tabindex="0"
+            role="button"
+            aria-pressed="false"
+          >
+            <div>
+              <!-- Recessed Image Well -->
+              <div class="neu-inset rounded-[20px] p-2 mb-5">
+                <div class="rounded-[14px] overflow-hidden aspect-[16/10] bg-transparent">
+                  <img
+                    src="./assets/pkg1-project.webp"
+                    alt="Minimalist matte ceramic representation of the Only Project ML notebook package"
+                    class="pkg-img w-full h-full object-cover block"
+                  />
+                </div>
+              </div>
+
+              <!-- Tier & Price -->
+              <div class="flex items-center justify-between gap-2 mb-2.5">
+                <span class="text-xs font-semibold tracking-wider uppercase" style="color: var(--ink-muted);">
+                  Package 01
+                </span>
+                <span class="pkg-selected-badge hidden text-xs font-medium px-2.5 py-0.5 rounded-full" style="background: var(--accent-soft); color: var(--accent);">
+                  Selected
+                </span>
+              </div>
+
+              <h2 class="text-lg font-semibold leading-snug" style="color: var(--ink);">
+                Only Project
+              </h2>
+
+              <div class="mt-3 mb-5 flex items-baseline gap-1.5">
+                <span class="text-xs font-semibold tracking-wide uppercase" style="color: var(--ink-muted);">NPR</span>
+                <span class="text-3xl font-semibold tracking-tight tabular-nums" style="color: var(--ink);">4,000</span>
+              </div>
+
+              <div class="neu-divider mb-5"></div>
+
+              <!-- Deliverables -->
+              <ul class="space-y-3 text-sm leading-relaxed" style="color: var(--ink-secondary);">
+                <li class="flex items-start gap-3">
+                  <span class="check-well mt-0.5">
+                    <svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  </span>
+                  <span>Pick a real-world topic &amp; dataset</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <span class="check-well mt-0.5">
+                    <svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  </span>
+                  <span>Clean &amp; prepare the data</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <span class="check-well mt-0.5">
+                    <svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  </span>
+                  <span>Build &amp; train 2 different ML models</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <span class="check-well mt-0.5">
+                    <svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  </span>
+                  <span>Show clear accuracy scores &amp; graphs</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <span class="check-well mt-0.5">
+                    <svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  </span>
+                  <span>Ready-to-run <code class="text-xs font-mono px-1.5 py-0.5 rounded neu-inset-sm">.ipynb</code> notebook with simple explanations + Code PDF</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="pt-6 mt-6">
+              <a
+                data-card-tg="1"
+                href="#"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="neu-btn w-full py-3.5 px-4 rounded-2xl text-sm font-semibold inline-flex items-center justify-center gap-2"
+              >
+                <svg class="w-4 h-4 shrink-0" style="color: var(--accent);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 2L11 13"></path>
+                  <path d="M22 2l-7 20-4-9-9-4 20-7z"></path>
+                </svg>
+                <span>Enquire on Telegram</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Package 2 -->
+          <article
+            class="pkg-card neu-raised rounded-[28px] p-6 flex flex-col justify-between"
+            data-pkg="2"
+            data-selected="true"
+            tabindex="0"
+            role="button"
+            aria-pressed="true"
+          >
+            <div>
+              <!-- Recessed Image Well -->
+              <div class="neu-inset rounded-[20px] p-2 mb-5">
+                <div class="rounded-[14px] overflow-hidden aspect-[16/10] bg-transparent">
+                  <img
+                    src="./assets/pkg2-report.webp"
+                    alt="Minimalist matte ceramic stack of report pages and frosted presentation slide for Package 2"
+                    class="pkg-img w-full h-full object-cover block"
+                  />
+                </div>
+              </div>
+
+              <!-- Tier & Price -->
+              <div class="flex items-center justify-between gap-2 mb-2.5">
+                <span class="text-xs font-semibold tracking-wider uppercase" style="color: var(--ink-muted);">
+                  Package 02
+                </span>
+                <span class="pkg-selected-badge text-xs font-medium px-2.5 py-0.5 rounded-full" style="background: var(--accent-soft); color: var(--accent);">
+                  Selected
+                </span>
+              </div>
+
+              <h2 class="text-lg font-semibold leading-snug" style="color: var(--ink);">
+                Project + Report &amp; Presentation
+              </h2>
+
+              <div class="mt-3 mb-5 flex items-baseline gap-1.5">
+                <span class="text-xs font-semibold tracking-wide uppercase" style="color: var(--ink-muted);">NPR</span>
+                <span class="text-3xl font-semibold tracking-tight tabular-nums" style="color: var(--ink);">8,000</span>
+              </div>
+
+              <div class="neu-divider mb-5"></div>
+
+              <!-- Included Base Pill -->
+              <div class="neu-inset-sm rounded-xl px-3.5 py-2 mb-4 text-xs font-medium" style="color: var(--ink);">
+                Everything in Package 1, plus:
+              </div>
+
+              <!-- Deliverables -->
+              <ul class="space-y-3 text-sm leading-relaxed" style="color: var(--ink-secondary);">
+                <li class="flex items-start gap-3">
+                  <span class="check-well mt-0.5">
+                    <svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  </span>
+                  <span>6-page report in clear academic English (Word + PDF)</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <span class="check-well mt-0.5">
+                    <svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  </span>
+                  <span>Ethics &amp; limits discussion</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <span class="check-well mt-0.5">
+                    <svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  </span>
+                  <span>UWE Bristol Harvard references</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <span class="check-well mt-0.5">
+                    <svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  </span>
+                  <span>PowerPoint slides (<code class="text-xs font-mono px-1.5 py-0.5 rounded neu-inset-sm">.pptx</code>) with easy speaker notes</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="pt-6 mt-6">
+              <a
+                data-card-tg="2"
+                href="#"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="neu-btn w-full py-3.5 px-4 rounded-2xl text-sm font-semibold inline-flex items-center justify-center gap-2"
+              >
+                <svg class="w-4 h-4 shrink-0" style="color: var(--accent);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 2L11 13"></path>
+                  <path d="M22 2l-7 20-4-9-9-4 20-7z"></path>
+                </svg>
+                <span>Enquire on Telegram</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Package 3 -->
+          <article
+            class="pkg-card neu-raised rounded-[28px] p-6 flex flex-col justify-between"
+            data-pkg="3"
+            data-selected="false"
+            tabindex="0"
+            role="button"
+            aria-pressed="false"
+          >
+            <div>
+              <!-- Recessed Image Well -->
+              <div class="neu-inset rounded-[20px] p-2 mb-5">
+                <div class="rounded-[14px] overflow-hidden aspect-[16/10] bg-transparent">
+                  <img
+                    src="./assets/pkg3-webapp.webp"
+                    alt="Minimalist matte ceramic display slab with side-by-side comparison bars and tactile dial for Package 3"
+                    class="pkg-img w-full h-full object-cover block"
+                  />
+                </div>
+              </div>
+
+              <!-- Tier & Price -->
+              <div class="flex items-center justify-between gap-2 mb-2.5">
+                <span class="text-xs font-semibold tracking-wider uppercase" style="color: var(--ink-muted);">
+                  Package 03
+                </span>
+                <div class="flex items-center gap-2">
+                  <span class="text-xs font-medium px-2.5 py-0.5 rounded-full neu-inset-sm" style="color: var(--ink-secondary);">
+                    Complete
+                  </span>
+                  <span class="pkg-selected-badge hidden text-xs font-medium px-2.5 py-0.5 rounded-full" style="background: var(--accent-soft); color: var(--accent);">
+                    Selected
+                  </span>
+                </div>
+              </div>
+
+              <h2 class="text-lg font-semibold leading-snug" style="color: var(--ink);">
+                Project + Report + Presentation + Web App
+              </h2>
+
+              <div class="mt-3 mb-5 flex items-baseline gap-1.5">
+                <span class="text-xs font-semibold tracking-wide uppercase" style="color: var(--ink-muted);">NPR</span>
+                <span class="text-3xl font-semibold tracking-tight tabular-nums" style="color: var(--ink);">12,000</span>
+              </div>
+
+              <div class="neu-divider mb-5"></div>
+
+              <!-- Included Base Pill -->
+              <div class="neu-inset-sm rounded-xl px-3.5 py-2 mb-4 text-xs font-medium" style="color: var(--ink);">
+                Everything in Package 2, plus:
+              </div>
+
+              <!-- Deliverables -->
+              <ul class="space-y-3 text-sm leading-relaxed" style="color: var(--ink-secondary);">
+                <li class="flex items-start gap-3">
+                  <span class="check-well mt-0.5">
+                    <svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  </span>
+                  <span>Full working website for live predictions &amp; side-by-side model comparison</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <span class="check-well mt-0.5">
+                    <svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  </span>
+                  <span>1-on-1 live walkthrough so you can answer teacher questions</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <span class="check-well mt-0.5">
+                    <svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  </span>
+                  <span>Priority WhatsApp support (<a href="https://wa.me/9779848795482" target="_blank" rel="noopener noreferrer" class="tabular-nums font-medium underline decoration-dotted underline-offset-4" style="color: var(--ink);">9848795482</a>) until 12 Jan 2027</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="pt-6 mt-6">
+              <a
+                data-card-tg="3"
+                href="#"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="neu-btn-accent w-full py-3.5 px-4 rounded-2xl text-sm font-semibold inline-flex items-center justify-center gap-2"
+              >
+                <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 2L11 13"></path>
+                  <path d="M22 2l-7 20-4-9-9-4 20-7z"></path>
+                </svg>
+                <span>Enquire on Telegram</span>
+              </a>
+            </div>
+          </article>
+
+        </div>
+      </main>
+
+      <!-- COMPARE VIEW -->
+      <section id="compareView" class="view-panel hidden" aria-label="Side-by-side package comparison">
+        <div class="neu-raised rounded-[28px] p-5 sm:p-7">
+          <div class="overflow-x-auto">
+            <table class="w-full min-w-[640px] border-collapse text-left">
+              <thead>
+                <tr>
+                  <th class="pb-5 pr-4 text-xs font-semibold uppercase tracking-wider w-[40%]" style="color: var(--ink-muted);">
+                    Deliverable
+                  </th>
+                  <th class="pb-5 px-3 text-center w-[20%]">
+                    <div class="text-xs font-semibold" style="color: var(--ink);">Only Project</div>
+                    <div class="text-sm font-semibold tabular-nums mt-0.5" style="color: var(--accent);">NPR 4,000</div>
+                  </th>
+                  <th class="pb-5 px-3 text-center w-[20%]">
+                    <div class="text-xs font-semibold" style="color: var(--ink);">Project + Report &amp; Slides</div>
+                    <div class="text-sm font-semibold tabular-nums mt-0.5" style="color: var(--accent);">NPR 8,000</div>
+                  </th>
+                  <th class="pb-5 px-3 text-center w-[20%]">
+                    <div class="text-xs font-semibold" style="color: var(--ink);">Full + Web App</div>
+                    <div class="text-sm font-semibold tabular-nums mt-0.5" style="color: var(--accent);">NPR 12,000</div>
+                  </th>
+                </tr>
+              </thead>
+              <tbody id="compareBody" class="text-sm" style="color: var(--ink-secondary);">
+              </tbody>
+              <tfoot>
+                <tr>
+                  <td class="pt-6 pr-4 text-xs" style="color: var(--ink-muted);">
+                    Direct Telegram enquiry (<span class="font-medium">@WHOISASSIGNMENT</span>)
+                  </td>
+                  <td class="pt-6 px-2 text-center">
+                    <a data-card-tg="1" href="#" target="_blank" rel="noopener noreferrer" class="neu-btn inline-flex items-center justify-center px-3.5 py-2.5 rounded-xl text-xs font-semibold w-full">
+                      Choose 01
+                    </a>
+                  </td>
+                  <td class="pt-6 px-2 text-center">
+                    <a data-card-tg="2" href="#" target="_blank" rel="noopener noreferrer" class="neu-btn inline-flex items-center justify-center px-3.5 py-2.5 rounded-xl text-xs font-semibold w-full">
+                      Choose 02
+                    </a>
+                  </td>
+                  <td class="pt-6 px-2 text-center">
+                    <a data-card-tg="3" href="#" target="_blank" rel="noopener noreferrer" class="neu-btn-accent inline-flex items-center justify-center px-3.5 py-2.5 rounded-xl text-xs font-semibold w-full">
+                      Choose 03
+                    </a>
+                  </td>
+                </tr>
+              </tfoot>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- Telegram Enquiry & Scannable QR Section -->
+      <section class="mt-8 neu-raised rounded-[28px] p-5 sm:p-7" aria-label="Telegram enquiry and QR code">
+        <div class="flex flex-col lg:flex-row items-stretch lg:items-center justify-between gap-6">
+
+          <!-- Left: Selected Package + Quick Enquiry Form -->
+          <div class="flex-1 min-w-0 space-y-4">
+            <div class="flex flex-wrap items-center justify-between gap-3">
+              <div class="flex items-center gap-3.5 min-w-0">
+                <div class="neu-inset-sm w-12 h-12 rounded-2xl flex items-center justify-center shrink-0">
+                  <span id="dockNumber" class="text-sm font-semibold tabular-nums" style="color: var(--accent);">02</span>
+                </div>
+                <div class="min-w-0">
+                  <div class="text-xs font-medium" style="color: var(--ink-muted);">Telegram Enquiry · Selected Package</div>
+                  <div id="dockTitle" class="text-base font-semibold truncate" style="color: var(--ink);">
+                    Project + Report &amp; Presentation
+                  </div>
+                  <div id="dockPrice" class="text-xs font-semibold tabular-nums mt-0.5" style="color: var(--accent);">
+                    NPR 8,000
+                  </div>
+                </div>
+              </div>
+
+              <!-- Quick Package Selector Pills -->
+              <div class="neu-inset-sm rounded-2xl p-1 inline-flex items-center gap-1" role="group" aria-label="Quick switch package">
+                <button type="button" data-quick-pkg="1" class="quick-pkg-btn px-3 py-1.5 rounded-xl text-xs font-semibold cursor-pointer">01</button>
+                <button type="button" data-quick-pkg="2" class="quick-pkg-btn px-3 py-1.5 rounded-xl text-xs font-semibold cursor-pointer">02</button>
+                <button type="button" data-quick-pkg="3" class="quick-pkg-btn px-3 py-1.5 rounded-xl text-xs font-semibold cursor-pointer">03</button>
+              </div>
+            </div>
+
+            <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
+              <div class="flex-1 min-w-0">
+                <label for="noteInput" class="sr-only">Optional topic or deadline note</label>
+                <input
+                  id="noteInput"
+                  type="text"
+                  maxlength="180"
+                  placeholder="Optional note — e.g. preferred topic or submission deadline"
+                  class="neu-input w-full px-4 py-3.5 rounded-2xl text-sm"
+                />
+              </div>
+
+              <a
+                id="dockTgBtn"
+                href="#"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="neu-btn-accent px-6 py-3.5 rounded-2xl text-sm font-semibold inline-flex items-center justify-center gap-2.5 whitespace-nowrap shrink-0"
+              >
+                <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 2L11 13"></path>
+                  <path d="M22 2l-7 20-4-9-9-4 20-7z"></path>
+                </svg>
+                <span>Open Telegram</span>
+              </a>
+            </div>
+
+            <p class="text-xs leading-relaxed" style="color: var(--ink-muted);">
+              Click <span class="font-medium" style="color: var(--ink-secondary);">Open Telegram</span> to message <a href="https://t.me/WHOISASSIGNMENT" target="_blank" rel="noopener noreferrer" class="font-medium underline decoration-dotted underline-offset-4" style="color: var(--ink-secondary);">@WHOISASSIGNMENT</a> directly with your package pre-filled, or scan the QR code with your phone camera.
+            </p>
+          </div>
+
+          <!-- Vertical Divider on Desktop -->
+          <div class="hidden lg:block w-0.5 self-stretch rounded-full" style="box-shadow: inset 1px 0 1px var(--sh-dark), 1px 0 0 var(--sh-light);"></div>
+          <div class="lg:hidden neu-divider"></div>
+
+          <!-- Right: Tactile Embedded Telegram QR Code -->
+          <div class="flex sm:flex-row lg:flex-col items-center justify-center gap-4 lg:gap-2.5 shrink-0">
+            <button
+              id="inlineQrBtn"
+              type="button"
+              class="qr-thumb-btn neu-inset p-2.5 rounded-[22px] cursor-pointer block"
+              aria-label="Enlarge Telegram QR code for @WHOISASSIGNMENT"
+              title="Click to enlarge QR code"
+            >
+              <div class="w-36 h-36 rounded-[14px] overflow-hidden bg-white p-1">
+                <img
+                  src="./assets/telegram-qr.webp"
+                  alt="Telegram QR code for @WHOISASSIGNMENT"
+                  class="w-full h-full object-contain block"
+                />
+              </div>
+            </button>
+            <div class="text-left lg:text-center">
+              <div class="text-xs font-semibold" style="color: var(--ink);">Scan for Telegram</div>
+              <div class="text-xs mt-0.5" style="color: var(--ink-muted);">Tap QR to enlarge</div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- Minimal Footer -->
+      <footer class="mt-6 flex flex-col sm:flex-row items-center justify-between gap-2 px-1 text-xs" style="color: var(--ink-muted);">
+        <span>
+          Enquiries on Telegram:
+          <a href="https://t.me/WHOISASSIGNMENT" target="_blank" rel="noopener noreferrer" class="font-medium underline decoration-dotted underline-offset-4" style="color: var(--ink-secondary);">@WHOISASSIGNMENT</a>
+        </span>
+        <span>
+          Package 3 priority WhatsApp support:
+          <a href="https://wa.me/9779848795482" target="_blank" rel="noopener noreferrer" class="font-medium underline decoration-dotted underline-offset-4 tabular-nums" style="color: var(--ink-secondary);">+977 9848795482</a>
+          (until 12 Jan 2027)
+        </span>
+      </footer>
+
+    </div>
+
+    <!-- Clean Neumorphic QR Lightbox Modal -->
+    <div
+      id="qrModal"
+      class="qr-modal-backdrop fixed inset-0 z-50 hidden items-center justify-center p-4"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="qrModalTitle"
+    >
+      <div class="qr-modal-card neu-raised rounded-[28px] p-6 sm:p-7 w-full max-w-sm text-center relative">
+        <button
+          id="closeQrModalBtn"
+          type="button"
+          class="neu-btn w-9 h-9 rounded-xl inline-flex items-center justify-center absolute top-5 right-5 cursor-pointer"
+          aria-label="Close QR code dialog"
+        >
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+
+        <div class="text-xs font-semibold uppercase tracking-wider mb-1" style="color: var(--ink-muted);">
+          Telegram Enquiry
+        </div>
+        <h3 id="qrModalTitle" class="text-lg font-semibold mb-5" style="color: var(--ink);">
+          @WHOISASSIGNMENT
+        </h3>
+
+        <div class="neu-inset rounded-[24px] p-3.5 inline-block mb-5">
+          <div class="w-60 h-60 sm:w-64 sm:h-64 rounded-[16px] overflow-hidden bg-white p-1.5">
+            <img
+              src="./assets/telegram-qr.webp"
+              alt="Enlarged Telegram QR code for @WHOISASSIGNMENT"
+              class="w-full h-full object-contain block"
+            />
+          </div>
+        </div>
+
+        <p class="text-xs leading-relaxed mb-5" style="color: var(--ink-secondary);">
+          Point your phone camera or Telegram scanner at the code to start an enquiry.
+        </p>
+
+        <a
+          id="modalTgBtn"
+          href="https://t.me/WHOISASSIGNMENT"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="neu-btn-accent w-full py-3.5 px-4 rounded-2xl text-sm font-semibold inline-flex items-center justify-center gap-2"
+        >
+          <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M22 2L11 13"></path>
+            <path d="M22 2l-7 20-4-9-9-4 20-7z"></path>
+          </svg>
+          <span>Open in Telegram</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const TELEGRAM_USER = "WHOISASSIGNMENT";
+      const TELEGRAM_HANDLE = "@WHOISASSIGNMENT";
+
+      const PACKAGES = {
+        "1": {
+          num: "01",
+          title: "Only Project",
+          price: "NPR 4,000"
+        },
+        "2": {
+          num: "02",
+          title: "Project + Report & Presentation",
+          price: "NPR 8,000"
+        },
+        "3": {
+          num: "03",
+          title: "Project + Report + Presentation + Web App",
+          price: "NPR 12,000"
+        }
+      };
+
+      const COMPARE_ROWS = [
+        { label: "Real-world topic & dataset selection", p: [true, true, true] },
+        { label: "Data cleaning & preparation", p: [true, true, true] },
+        { label: "2 different ML models built & trained", p: [true, true, true] },
+        { label: "Clear accuracy scores & graphs", p: [true, true, true] },
+        { label: "Ready-to-run .ipynb notebook + Code PDF", p: [true, true, true] },
+        { label: "6-page academic report (Word + PDF)", p: [false, true, true] },
+        { label: "Ethics & limitations discussion", p: [false, true, true] },
+        { label: "UWE Bristol Harvard references", p: [false, true, true] },
+        { label: "PowerPoint slides (.pptx) with speaker notes", p: [false, true, true] },
+        { label: "Working web app for live predictions & model comparison", p: [false, false, true] },
+        { label: "1-on-1 live walkthrough for teacher Q&A", p: [false, false, true] },
+        { label: "Priority WhatsApp support (9848795482) until 12 Jan 2027", p: [false, false, true] }
+      ];
+
+      let selectedId = "2";
+      const appEl = document.getElementById("app");
+      const noteInput = document.getElementById("noteInput");
+      const dockNumber = document.getElementById("dockNumber");
+      const dockTitle = document.getElementById("dockTitle");
+      const dockPrice = document.getElementById("dockPrice");
+      const dockTgBtn = document.getElementById("dockTgBtn");
+      const modalTgBtn = document.getElementById("modalTgBtn");
+      const cards = document.querySelectorAll(".pkg-card");
+      const quickBtns = document.querySelectorAll(".quick-pkg-btn");
+      const viewSwitch = document.getElementById("viewSwitch");
+      const cardsView = document.getElementById("cardsView");
+      const compareView = document.getElementById("compareView");
+      const compareBody = document.getElementById("compareBody");
+
+      function buildTelegramUrl(pkgId, extraNote) {
+        const pkg = PACKAGES[pkgId];
+        let msg = `Hi, I would like to enquire about Package ${pkg.num}: ${pkg.title} (${pkg.price}) for my Machine Learning assignment.`;
+        const cleaned = (extraNote || "").trim();
+        if (cleaned) {
+          msg += `\nNote: ${cleaned}`;
+        }
+        return `https://t.me/${TELEGRAM_USER}?text=${encodeURIComponent(msg)}`;
+      }
+
+      function refreshLinks() {
+        const note = noteInput.value;
+        document.querySelectorAll("[data-card-tg]").forEach((anchor) => {
+          const id = anchor.getAttribute("data-card-tg");
+          anchor.href = buildTelegramUrl(id, note);
+        });
+        const active = PACKAGES[selectedId];
+        dockNumber.textContent = active.num;
+        dockTitle.textContent = active.title;
+        dockPrice.textContent = active.price;
+        const activeUrl = buildTelegramUrl(selectedId, note);
+        dockTgBtn.href = activeUrl;
+        modalTgBtn.href = activeUrl;
+      }
+
+      function selectPackage(pkgId) {
+        selectedId = pkgId;
+        cards.forEach((card) => {
+          const isSelected = card.getAttribute("data-pkg") === pkgId;
+          card.setAttribute("data-selected", String(isSelected));
+          card.setAttribute("aria-pressed", String(isSelected));
+          const badge = card.querySelector(".pkg-selected-badge");
+          if (badge) {
+            badge.classList.toggle("hidden", !isSelected);
+          }
+        });
+        quickBtns.forEach((btn) => {
+          const isSelected = btn.getAttribute("data-quick-pkg") === pkgId;
+          if (isSelected) {
+            btn.classList.add("neu-raised-sm");
+            btn.style.color = "var(--accent)";
+          } else {
+            btn.classList.remove("neu-raised-sm");
+            btn.style.color = "var(--ink-muted)";
+          }
+        });
+        refreshLinks();
+      }
+
+      function renderCompareTable() {
+        const checkSvg = `<span class="check-well mx-auto"><svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg></span>`;
+        const dashSvg = `<span class="inline-block w-3 h-0.5 rounded-full opacity-35" style="background: var(--ink-muted);" aria-label="Not included"></span>`;
+
+        compareBody.innerHTML = COMPARE_ROWS.map((row) => {
+          const cells = row.p.map((inc) => `<td class="py-3.5 px-3 text-center">${inc ? checkSvg : dashSvg}</td>`).join("");
+          return `<tr class="border-t" style="border-color: rgba(128, 140, 158, 0.16);"><td class="py-3.5 pr-4 font-normal">${row.label}</td>${cells}</tr>`;
+        }).join("");
+      }
+
+      cards.forEach((card) => {
+        card.addEventListener("click", (e) => {
+          if (e.target.closest("a")) return;
+          selectPackage(card.getAttribute("data-pkg"));
+        });
+        card.addEventListener("keydown", (e) => {
+          if (e.key === "Enter" || e.key === " ") {
+            if (e.target.closest("a")) return;
+            e.preventDefault();
+            selectPackage(card.getAttribute("data-pkg"));
+          }
+        });
+      });
+
+      quickBtns.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          selectPackage(btn.getAttribute("data-quick-pkg"));
+        });
+      });
+
+      noteInput.addEventListener("input", refreshLinks);
+
+      // View toggle
+      viewSwitch.querySelectorAll(".seg-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const target = btn.getAttribute("data-target");
+          viewSwitch.setAttribute("data-view", target);
+          viewSwitch.querySelectorAll(".seg-btn").forEach((b) => {
+            const active = b.getAttribute("data-target") === target;
+            b.setAttribute("aria-selected", String(active));
+            b.style.color = active ? "var(--ink)" : "var(--ink-muted)";
+          });
+          cardsView.classList.toggle("hidden", target !== "cards");
+          compareView.classList.toggle("hidden", target !== "compare");
+        });
+      });
+
+      // Copy Telegram Handle
+      const copyBtn = document.getElementById("copyHandleBtn");
+      const copyLabel = document.getElementById("copyLabel");
+      let copyTimer = null;
+
+      copyBtn.addEventListener("click", async () => {
+        try {
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            await navigator.clipboard.writeText(TELEGRAM_HANDLE);
+          } else {
+            const ta = document.createElement("textarea");
+            ta.value = TELEGRAM_HANDLE;
+            ta.style.position = "fixed";
+            ta.style.opacity = "0";
+            document.body.appendChild(ta);
+            ta.select();
+            document.execCommand("copy");
+            document.body.removeChild(ta);
+          }
+          copyLabel.textContent = "Copied";
+          copyBtn.style.color = "var(--accent)";
+          clearTimeout(copyTimer);
+          copyTimer = setTimeout(() => {
+            copyLabel.textContent = "Copy";
+            copyBtn.style.color = "var(--ink-secondary)";
+          }, 1800);
+        } catch (_) {
+          copyLabel.textContent = TELEGRAM_HANDLE;
+        }
+      });
+
+      // QR Modal Controls
+      const qrModal = document.getElementById("qrModal");
+      const openQrModalBtn = document.getElementById("openQrModalBtn");
+      const inlineQrBtn = document.getElementById("inlineQrBtn");
+      const closeQrModalBtn = document.getElementById("closeQrModalBtn");
+
+      function openQrModal() {
+        qrModal.classList.remove("hidden");
+        qrModal.classList.add("flex");
+        closeQrModalBtn.focus();
+      }
+
+      function closeQrModal() {
+        qrModal.classList.add("hidden");
+        qrModal.classList.remove("flex");
+      }
+
+      openQrModalBtn.addEventListener("click", openQrModal);
+      inlineQrBtn.addEventListener("click", openQrModal);
+      closeQrModalBtn.addEventListener("click", closeQrModal);
+      qrModal.addEventListener("click", (e) => {
+        if (e.target === qrModal) closeQrModal();
+      });
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape" && !qrModal.classList.contains("hidden")) {
+          closeQrModal();
+        }
+      });
+
+      // Light / Dark Clay Toggle
+      const modeToggle = document.getElementById("modeToggle");
+      const iconMoon = document.getElementById("iconMoon");
+      const iconSun = document.getElementById("iconSun");
+
+      function setMode(mode) {
+        appEl.setAttribute("data-mode", mode);
+        const isDark = mode === "dark";
+        iconMoon.classList.toggle("hidden", isDark);
+        iconSun.classList.toggle("hidden", !isDark);
+      }
+
+      modeToggle.addEventListener("click", () => {
+        const next = appEl.getAttribute("data-mode") === "dark" ? "light" : "dark";
+        setMode(next);
+      });
+
+      renderCompareTable();
+      selectPackage(selectedId);
+    })();
+  </script>
+</body>
+</html>
