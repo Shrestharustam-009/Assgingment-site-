@@ -1136,3 +1136,67 @@
     .qr-thumb-btn:hover {
       transform: scale(1.02);
     }
+
+    /* Countdown Grid & Wells */
+    .countdown-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 0.625rem;
+    }
+
+    .countdown-well {
+      background: var(--surface);
+      border-radius: 16px;
+      padding: 0.625rem 0.5rem;
+      text-align: center;
+      box-shadow:
+        inset 3px 3px 7px var(--sh-dark),
+        inset -3px -3px 7px var(--sh-light);
+    }
+
+    .countdown-val {
+      font-size: 1.375rem;
+      line-height: 1.2;
+      font-weight: 600;
+      font-variant-numeric: tabular-nums;
+      color: var(--ink);
+    }
+
+    .countdown-unit {
+      font-size: 0.6875rem;
+      line-height: 1;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      margin-top: 0.25rem;
+      color: var(--ink-muted);
+    }
+
+    .note-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1rem;
+    }
+
+    @media (min-width: 768px) {
+      .note-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    /* Fixed QR Thumbnail Box */
+    .qr-thumb-box {
+      width: 116px;
+      height: 116px;
+      border-radius: 14px;
+      overflow: hidden;
+      background: #ffffff;
+      padding: 6px;
+    }
+
+    .qr-thumb-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
+    }

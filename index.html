@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Machine Learning Assignment Packages — @WHOISASSIGNMENT</title>
-  <meta name="description" content="Machine Learning Assignment Packages — Only Project (NPR 4,000), Project + Report & Presentation (NPR 8,000), and Full + Web App (NPR 12,000). Enquire on Telegram @WHOISASSIGNMENT." />
+  <meta name="description" content="Machine Learning Assignment Packages (UFCFAS-15-2) — Only Project (NPR 5,000), Project + Report (NPR 7,000), and Project + Report + Web App + Presentation (NPR 13,000). Prices increase NPR 1,000 every 7 days. Enquire on Telegram @WHOISASSIGNMENT." />
   <link rel="stylesheet" href="./styles.css" />
 </head>
 <body class="m-0 p-0 antialiased">
@@ -12,25 +12,25 @@
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-11">
 
       <!-- Top Header -->
-      <header class="flex flex-col md:flex-row md:items-center md:justify-between gap-5 mb-8 sm:mb-10">
+      <header class="neu-raised rounded-[28px] p-5 sm:p-6 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-5 mb-7">
         <div class="min-w-0">
-          <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full neu-inset-sm mb-3">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full neu-inset-sm mb-2.5">
             <span class="w-2 h-2 rounded-full" style="background: var(--accent);"></span>
-            <span class="text-xs font-medium tracking-wide" style="color: var(--ink-secondary);">
-              Machine Learning Coursework
+            <span class="text-xs font-semibold tracking-wide" style="color: var(--ink-secondary);">
+              UWE Bristol · UFCFAS-15-2 · Machine Learning
             </span>
           </div>
           <h1 class="text-2xl sm:text-3xl font-semibold tracking-tight leading-tight" style="color: var(--ink);">
             Assignment Packages
           </h1>
           <p class="mt-1.5 text-sm leading-relaxed max-w-xl" style="color: var(--ink-secondary);">
-            Three clear options — from a clean, runnable ML notebook to a complete report, slides, and live web app.
+            Three clear options — from a runnable ML notebook to a 6-page report, live web app, and presentation.
           </p>
         </div>
 
-        <!-- Direct Telegram Pill, QR Trigger & Clay Theme Switch -->
-        <div class="flex flex-wrap items-center gap-3 shrink-0">
-          <div class="neu-raised-sm rounded-2xl p-1.5 flex items-center gap-1.5">
+        <!-- Direct Telegram Pill, QR Triggers & Clay Theme Switch -->
+        <div class="flex flex-wrap items-center gap-2.5 shrink-0">
+          <div class="neu-inset-sm rounded-2xl p-1.5 flex items-center gap-1.5">
             <a
               id="headerTgLink"
               href="https://t.me/WHOISASSIGNMENT"
@@ -49,7 +49,7 @@
             <button
               id="copyHandleBtn"
               type="button"
-              class="neu-inset-sm px-2.5 py-2 rounded-xl text-xs font-medium inline-flex items-center gap-1.5 cursor-pointer"
+              class="neu-raised-sm px-2.5 py-2 rounded-xl text-xs font-medium inline-flex items-center gap-1.5 cursor-pointer"
               style="color: var(--ink-secondary);"
               aria-label="Copy Telegram handle @WHOISASSIGNMENT"
             >
@@ -65,8 +65,8 @@
             id="openQrModalBtn"
             type="button"
             class="neu-btn h-11 px-3.5 rounded-2xl inline-flex items-center justify-center gap-2 text-xs font-semibold cursor-pointer"
-            aria-label="Show Telegram QR Code"
-            title="Show Telegram QR Code"
+            aria-label="Show Telegram and WhatsApp QR Codes"
+            title="Show QR Codes"
           >
             <svg class="w-4 h-4" style="color: var(--accent);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <rect x="3" y="3" width="7" height="7" rx="1"></rect>
@@ -76,7 +76,7 @@
               <path d="M20 14v3h-3"></path>
               <path d="M14 20h7"></path>
             </svg>
-            <span>QR</span>
+            <span>QR Codes</span>
           </button>
 
           <button
@@ -103,6 +103,50 @@
           </button>
         </div>
       </header>
+
+      <!-- Submission Countdown & Weekly Price Escalation Banner -->
+      <section class="neu-raised rounded-[28px] p-5 sm:p-6 mb-7" aria-label="Assignment submission countdown and pricing schedule">
+        <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-5">
+          <div class="space-y-1.5 min-w-0">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full neu-inset-sm">
+              <span class="w-2 h-2 rounded-full" style="background: var(--accent);"></span>
+              <span class="text-xs font-semibold tracking-wide" style="color: var(--ink);">
+                Submission Deadline · 12 Jan 2027, 23:59 NPT
+              </span>
+            </div>
+            <h2 class="text-base sm:text-lg font-semibold" style="color: var(--ink);">
+              Assignment Countdown &amp; Weekly Rate
+            </h2>
+            <p id="priceTierStatus" class="text-xs leading-relaxed" style="color: var(--ink-secondary);">
+              Base rate active · Every 7 days, all packages increase by <span class="font-semibold" style="color: var(--accent);">NPR 1,000</span>.
+            </p>
+          </div>
+
+          <div class="w-full lg:w-auto lg:min-w-[340px] space-y-2">
+            <div class="countdown-grid" role="timer" aria-live="off">
+              <div class="countdown-well">
+                <div id="cdDays" class="countdown-val">--</div>
+                <div class="countdown-unit">Days</div>
+              </div>
+              <div class="countdown-well">
+                <div id="cdHours" class="countdown-val">--</div>
+                <div class="countdown-unit">Hours</div>
+              </div>
+              <div class="countdown-well">
+                <div id="cdMins" class="countdown-val">--</div>
+                <div class="countdown-unit">Mins</div>
+              </div>
+              <div class="countdown-well">
+                <div id="cdSecs" class="countdown-val">--</div>
+                <div class="countdown-unit">Secs</div>
+              </div>
+            </div>
+            <div id="nextHikeText" class="text-xs text-right font-medium tabular-nums" style="color: var(--ink-muted);">
+              Next +NPR 1,000 increase in --
+            </div>
+          </div>
+        </div>
+      </section>
 
       <!-- Segmented View Toggle -->
       <div class="flex flex-wrap items-center justify-between gap-4 mb-7">
@@ -154,7 +198,7 @@
                 <div class="rounded-[14px] overflow-hidden aspect-[16/10] bg-transparent">
                   <img
                     src="./assets/pkg1-project.webp"
-                    alt="Minimalist matte ceramic representation of the Only Project ML notebook package"
+                    alt="Minimalist studio preview of a Python Jupyter Notebook with two ML model accuracy charts for Package 1"
                     class="pkg-img w-full h-full object-cover block"
                   />
                 </div>
@@ -165,18 +209,26 @@
                 <span class="text-xs font-semibold tracking-wider uppercase" style="color: var(--ink-muted);">
                   Package 01
                 </span>
-                <span class="pkg-selected-badge hidden text-xs font-medium px-2.5 py-0.5 rounded-full" style="background: var(--accent-soft); color: var(--accent);">
-                  Selected
-                </span>
+                <div class="flex items-center gap-2">
+                  <span class="text-xs font-medium px-2.5 py-0.5 rounded-full neu-inset-sm" style="color: var(--ink-secondary);">
+                    Basic
+                  </span>
+                  <span class="pkg-selected-badge hidden text-xs font-medium px-2.5 py-0.5 rounded-full" style="background: var(--accent-soft); color: var(--accent);">
+                    Selected
+                  </span>
+                </div>
               </div>
 
               <h2 class="text-lg font-semibold leading-snug" style="color: var(--ink);">
                 Only Project
               </h2>
 
-              <div class="mt-3 mb-5 flex items-baseline gap-1.5">
-                <span class="text-xs font-semibold tracking-wide uppercase" style="color: var(--ink-muted);">NPR</span>
-                <span class="text-3xl font-semibold tracking-tight tabular-nums" style="color: var(--ink);">4,000</span>
+              <div class="mt-3 mb-5">
+                <div class="flex items-baseline gap-1.5">
+                  <span class="text-xs font-semibold tracking-wide uppercase" style="color: var(--ink-muted);">NPR</span>
+                  <span id="pkg1Price" class="text-3xl font-semibold tracking-tight tabular-nums" style="color: var(--ink);">5,000</span>
+                </div>
+                <div id="pkg1Sub" class="text-xs mt-1 hidden" style="color: var(--accent);"></div>
               </div>
 
               <div class="neu-divider mb-5"></div>
@@ -187,31 +239,31 @@
                   <span class="check-well mt-0.5">
                     <svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
                   </span>
-                  <span>Pick a real-world topic &amp; dataset</span>
+                  <span>Real-world problem &amp; dataset selection (classification or regression)</span>
                 </li>
                 <li class="flex items-start gap-3">
                   <span class="check-well mt-0.5">
                     <svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
                   </span>
-                  <span>Clean &amp; prepare the data</span>
+                  <span>Data exploration, cleaning &amp; preprocessing (leakage &amp; reproducibility)</span>
                 </li>
                 <li class="flex items-start gap-3">
                   <span class="check-well mt-0.5">
                     <svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
                   </span>
-                  <span>Build &amp; train 2 different ML models</span>
+                  <span>Build &amp; train 2 different ML models on the same dataset</span>
                 </li>
                 <li class="flex items-start gap-3">
                   <span class="check-well mt-0.5">
                     <svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
                   </span>
-                  <span>Show clear accuracy scores &amp; graphs</span>
+                  <span>Evaluation metrics, accuracy scores &amp; comparative graphs</span>
                 </li>
                 <li class="flex items-start gap-3">
                   <span class="check-well mt-0.5">
                     <svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
                   </span>
-                  <span>Ready-to-run <code class="text-xs font-mono px-1.5 py-0.5 rounded neu-inset-sm">.ipynb</code> notebook with simple explanations + Code PDF</span>
+                  <span>Ready-to-run <code class="text-xs font-mono px-1.5 py-0.5 rounded neu-inset-sm">.ipynb</code> notebook with Markdown explanations + Code PDF</span>
                 </li>
               </ul>
             </div>
@@ -248,7 +300,7 @@
                 <div class="rounded-[14px] overflow-hidden aspect-[16/10] bg-transparent">
                   <img
                     src="./assets/pkg2-report.webp"
-                    alt="Minimalist matte ceramic stack of report pages and frosted presentation slide for Package 2"
+                    alt="Minimalist studio preview of a 6-page academic project report with evaluation charts and ML code card for Package 2"
                     class="pkg-img w-full h-full object-cover block"
                   />
                 </div>
@@ -265,12 +317,15 @@
               </div>
 
               <h2 class="text-lg font-semibold leading-snug" style="color: var(--ink);">
-                Project + Report &amp; Presentation
+                Project + Report
               </h2>
 
-              <div class="mt-3 mb-5 flex items-baseline gap-1.5">
-                <span class="text-xs font-semibold tracking-wide uppercase" style="color: var(--ink-muted);">NPR</span>
-                <span class="text-3xl font-semibold tracking-tight tabular-nums" style="color: var(--ink);">8,000</span>
+              <div class="mt-3 mb-5">
+                <div class="flex items-baseline gap-1.5">
+                  <span class="text-xs font-semibold tracking-wide uppercase" style="color: var(--ink-muted);">NPR</span>
+                  <span id="pkg2Price" class="text-3xl font-semibold tracking-tight tabular-nums" style="color: var(--ink);">7,000</span>
+                </div>
+                <div id="pkg2Sub" class="text-xs mt-1 hidden" style="color: var(--accent);"></div>
               </div>
 
               <div class="neu-divider mb-5"></div>
@@ -286,25 +341,19 @@
                   <span class="check-well mt-0.5">
                     <svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
                   </span>
-                  <span>6-page report in clear academic English (Word + PDF)</span>
+                  <span>6-page report (~2,000 words) in clear academic English (Word + PDF)</span>
                 </li>
                 <li class="flex items-start gap-3">
                   <span class="check-well mt-0.5">
                     <svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
                   </span>
-                  <span>Ethics &amp; limits discussion</span>
+                  <span>Critical analysis: effectiveness, ethics &amp; limitations</span>
                 </li>
                 <li class="flex items-start gap-3">
                   <span class="check-well mt-0.5">
                     <svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
                   </span>
                   <span>UWE Bristol Harvard references</span>
-                </li>
-                <li class="flex items-start gap-3">
-                  <span class="check-well mt-0.5">
-                    <svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                  </span>
-                  <span>PowerPoint slides (<code class="text-xs font-mono px-1.5 py-0.5 rounded neu-inset-sm">.pptx</code>) with easy speaker notes</span>
                 </li>
               </ul>
             </div>
@@ -341,7 +390,7 @@
                 <div class="rounded-[14px] overflow-hidden aspect-[16/10] bg-transparent">
                   <img
                     src="./assets/pkg3-webapp.webp"
-                    alt="Minimalist matte ceramic display slab with side-by-side comparison bars and tactile dial for Package 3"
+                    alt="Minimalist studio preview of a live ML prediction web app, presentation slide card, and project report for Package 3"
                     class="pkg-img w-full h-full object-cover block"
                   />
                 </div>
@@ -363,12 +412,15 @@
               </div>
 
               <h2 class="text-lg font-semibold leading-snug" style="color: var(--ink);">
-                Project + Report + Presentation + Web App
+                Project + Report + Web App + Presentation
               </h2>
 
-              <div class="mt-3 mb-5 flex items-baseline gap-1.5">
-                <span class="text-xs font-semibold tracking-wide uppercase" style="color: var(--ink-muted);">NPR</span>
-                <span class="text-3xl font-semibold tracking-tight tabular-nums" style="color: var(--ink);">12,000</span>
+              <div class="mt-3 mb-5">
+                <div class="flex items-baseline gap-1.5">
+                  <span class="text-xs font-semibold tracking-wide uppercase" style="color: var(--ink-muted);">NPR</span>
+                  <span id="pkg3Price" class="text-3xl font-semibold tracking-tight tabular-nums" style="color: var(--ink);">13,000</span>
+                </div>
+                <div id="pkg3Sub" class="text-xs mt-1 hidden" style="color: var(--accent);"></div>
               </div>
 
               <div class="neu-divider mb-5"></div>
@@ -384,7 +436,13 @@
                   <span class="check-well mt-0.5">
                     <svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
                   </span>
-                  <span>Full working website for live predictions &amp; side-by-side model comparison</span>
+                  <span>Project integration in a working web app for live predictions &amp; model comparison</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <span class="check-well mt-0.5">
+                    <svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  </span>
+                  <span>PowerPoint slides (<code class="text-xs font-mono px-1.5 py-0.5 rounded neu-inset-sm">.pptx</code>) with easy speaker notes</span>
                 </li>
                 <li class="flex items-start gap-3">
                   <span class="check-well mt-0.5">
@@ -396,7 +454,7 @@
                   <span class="check-well mt-0.5">
                     <svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
                   </span>
-                  <span>Priority WhatsApp support (<a href="https://wa.me/9779848795482" target="_blank" rel="noopener noreferrer" class="tabular-nums font-medium underline decoration-dotted underline-offset-4" style="color: var(--ink);">9848795482</a>) until 12 Jan 2027</span>
+                  <span>Priority WhatsApp support (<button type="button" data-open-qr="whatsapp" class="font-medium underline decoration-dotted underline-offset-4 cursor-pointer" style="color: var(--ink);">scan WhatsApp QR</button>) until 12 Jan 2027</span>
                 </li>
               </ul>
             </div>
@@ -432,16 +490,16 @@
                     Deliverable
                   </th>
                   <th class="pb-5 px-3 text-center w-[20%]">
-                    <div class="text-xs font-semibold" style="color: var(--ink);">Only Project</div>
-                    <div class="text-sm font-semibold tabular-nums mt-0.5" style="color: var(--accent);">NPR 4,000</div>
+                    <div class="text-xs font-semibold" style="color: var(--ink);">Only Project (Basic)</div>
+                    <div id="cmp1Price" class="text-sm font-semibold tabular-nums mt-0.5" style="color: var(--accent);">NPR 5,000</div>
                   </th>
                   <th class="pb-5 px-3 text-center w-[20%]">
-                    <div class="text-xs font-semibold" style="color: var(--ink);">Project + Report &amp; Slides</div>
-                    <div class="text-sm font-semibold tabular-nums mt-0.5" style="color: var(--accent);">NPR 8,000</div>
+                    <div class="text-xs font-semibold" style="color: var(--ink);">Project + Report</div>
+                    <div id="cmp2Price" class="text-sm font-semibold tabular-nums mt-0.5" style="color: var(--accent);">NPR 7,000</div>
                   </th>
                   <th class="pb-5 px-3 text-center w-[20%]">
-                    <div class="text-xs font-semibold" style="color: var(--ink);">Full + Web App</div>
-                    <div class="text-sm font-semibold tabular-nums mt-0.5" style="color: var(--accent);">NPR 12,000</div>
+                    <div class="text-xs font-semibold" style="color: var(--ink);">Full + Web App &amp; Slides</div>
+                    <div id="cmp3Price" class="text-sm font-semibold tabular-nums mt-0.5" style="color: var(--accent);">NPR 13,000</div>
                   </th>
                 </tr>
               </thead>
@@ -488,10 +546,10 @@
                 <div class="min-w-0">
                   <div class="text-xs font-medium" style="color: var(--ink-muted);">Telegram Enquiry · Selected Package</div>
                   <div id="dockTitle" class="text-base font-semibold truncate" style="color: var(--ink);">
-                    Project + Report &amp; Presentation
+                    Project + Report
                   </div>
                   <div id="dockPrice" class="text-xs font-semibold tabular-nums mt-0.5" style="color: var(--accent);">
-                    NPR 8,000
+                    NPR 7,000
                   </div>
                 </div>
               </div>
@@ -540,29 +598,89 @@
           <div class="hidden lg:block w-0.5 self-stretch rounded-full" style="box-shadow: inset 1px 0 1px var(--sh-dark), 1px 0 0 var(--sh-light);"></div>
           <div class="lg:hidden neu-divider"></div>
 
-          <!-- Right: Tactile Embedded Telegram QR Code -->
-          <div class="flex sm:flex-row lg:flex-col items-center justify-center gap-4 lg:gap-2.5 shrink-0">
-            <button
-              id="inlineQrBtn"
-              type="button"
-              class="qr-thumb-btn neu-inset p-2.5 rounded-[22px] cursor-pointer block"
-              aria-label="Enlarge Telegram QR code for @WHOISASSIGNMENT"
-              title="Click to enlarge QR code"
-            >
-              <div class="w-36 h-36 rounded-[14px] overflow-hidden bg-white p-1">
-                <img
-                  src="./assets/telegram-qr.webp"
-                  alt="Telegram QR code for @WHOISASSIGNMENT"
-                  class="w-full h-full object-contain block"
-                />
+          <!-- Right: Tactile Embedded QR Codes (Telegram & WhatsApp) -->
+          <div class="flex flex-wrap items-center justify-center gap-4 shrink-0">
+            <div class="flex flex-col items-center gap-2">
+              <button
+                id="inlineQrBtn"
+                data-open-qr="telegram"
+                type="button"
+                class="qr-thumb-btn neu-inset p-2 rounded-[20px] cursor-pointer block"
+                aria-label="Enlarge Telegram QR code for @WHOISASSIGNMENT"
+                title="Click to enlarge Telegram QR code"
+              >
+                <div class="qr-thumb-box">
+                  <img
+                    src="./assets/telegram-qr.webp"
+                    alt="Telegram QR code for @WHOISASSIGNMENT"
+                  />
+                </div>
+              </button>
+              <div class="text-center">
+                <div class="text-xs font-semibold" style="color: var(--ink);">Telegram QR</div>
+                <div class="text-xs" style="color: var(--ink-muted);">Tap to enlarge</div>
               </div>
-            </button>
-            <div class="text-left lg:text-center">
-              <div class="text-xs font-semibold" style="color: var(--ink);">Scan for Telegram</div>
-              <div class="text-xs mt-0.5" style="color: var(--ink-muted);">Tap QR to enlarge</div>
+            </div>
+
+            <div class="flex flex-col items-center gap-2">
+              <button
+                id="inlineWaQrBtn"
+                data-open-qr="whatsapp"
+                type="button"
+                class="qr-thumb-btn neu-inset p-2 rounded-[20px] cursor-pointer block"
+                aria-label="Enlarge WhatsApp Business QR code"
+                title="Click to enlarge WhatsApp QR code"
+              >
+                <div class="qr-thumb-box">
+                  <img
+                    src="./assets/whatsapp-qr.webp"
+                    alt="WhatsApp Business QR code for Assignments"
+                  />
+                </div>
+              </button>
+              <div class="text-center">
+                <div class="text-xs font-semibold" style="color: var(--ink);">WhatsApp QR</div>
+                <div class="text-xs" style="color: var(--ink-muted);">Assignments</div>
+              </div>
             </div>
           </div>
 
+        </div>
+      </section>
+
+      <!-- Important Notes & Assignment Brief Checklist -->
+      <section class="mt-8 neu-raised rounded-[28px] p-5 sm:p-7" aria-label="Important notes and assignment requirements">
+        <div class="flex items-center gap-2.5 mb-4">
+          <span class="check-well">
+            <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="10"></circle>
+              <line x1="12" y1="16" x2="12" y2="12"></line>
+              <line x1="12" y1="8" x2="12.01" y2="8"></line>
+            </svg>
+          </span>
+          <h2 class="text-base font-semibold" style="color: var(--ink);">
+            Important Note &amp; Assignment Checklist
+          </h2>
+        </div>
+
+        <div class="note-grid">
+          <div class="neu-inset rounded-2xl p-4 space-y-2">
+            <div class="text-xs font-semibold uppercase tracking-wider" style="color: var(--accent);">
+              Weekly Price Increase (+NPR 1,000 / 7 Days)
+            </div>
+            <p class="text-xs leading-relaxed" style="color: var(--ink-secondary);">
+              Base package rates (<strong style="color: var(--ink);">NPR 5,000</strong> / <strong style="color: var(--ink);">NPR 7,000</strong> / <strong style="color: var(--ink);">NPR 13,000</strong>) apply from <strong style="color: var(--ink);">16 Dec 2026</strong>. Every <strong style="color: var(--ink);">7 days</strong>, all package prices automatically increase by <strong style="color: var(--ink);">NPR 1,000</strong> as the submission deadline approaches. Book early to lock in the current rate.
+            </p>
+          </div>
+
+          <div class="neu-inset rounded-2xl p-4 space-y-2">
+            <div class="text-xs font-semibold uppercase tracking-wider" style="color: var(--accent);">
+              UFCFAS-15-2 Assignment Brief Note
+            </div>
+            <p class="text-xs leading-relaxed" style="color: var(--ink-secondary);">
+              Blackboard submission is due <strong style="color: var(--ink);">12 Jan 2027, 23:59 NPT</strong> (<code class="text-xs font-mono">.ipynb</code> notebook, Code PDF, and 6-page / ~2,000-word Report PDF with UWE Harvard references). Per the brief, <strong style="color: var(--ink);">presentation is mandatory</strong> (work without a presentation is marked as non-submission) — slides &amp; speaker notes are included in <strong style="color: var(--ink);">Package 03</strong>.
+            </p>
+          </div>
         </div>
       </section>
 
@@ -574,7 +692,7 @@
         </span>
         <span>
           Package 3 priority WhatsApp support:
-          <a href="https://wa.me/9779848795482" target="_blank" rel="noopener noreferrer" class="font-medium underline decoration-dotted underline-offset-4 tabular-nums" style="color: var(--ink-secondary);">+977 9848795482</a>
+          <button type="button" data-open-qr="whatsapp" class="font-medium underline decoration-dotted underline-offset-4 cursor-pointer" style="color: var(--ink-secondary);">Scan WhatsApp QR</button>
           (until 12 Jan 2027)
         </span>
       </footer>
@@ -602,16 +720,23 @@
           </svg>
         </button>
 
-        <div class="text-xs font-semibold uppercase tracking-wider mb-1" style="color: var(--ink-muted);">
+        <div id="qrModalKicker" class="text-xs font-semibold uppercase tracking-wider mb-1" style="color: var(--ink-muted);">
           Telegram Enquiry
         </div>
-        <h3 id="qrModalTitle" class="text-lg font-semibold mb-5" style="color: var(--ink);">
+        <h3 id="qrModalTitle" class="text-lg font-semibold mb-3" style="color: var(--ink);">
           @WHOISASSIGNMENT
         </h3>
+
+        <!-- QR Channel Switch -->
+        <div class="neu-inset-sm rounded-2xl p-1 inline-flex items-center gap-1 mb-5" role="group" aria-label="Switch QR code channel">
+          <button type="button" data-qr-tab="telegram" class="qr-tab-btn px-3 py-1.5 rounded-xl text-xs font-semibold cursor-pointer">Telegram</button>
+          <button type="button" data-qr-tab="whatsapp" class="qr-tab-btn px-3 py-1.5 rounded-xl text-xs font-semibold cursor-pointer">WhatsApp</button>
+        </div>
 
         <div class="neu-inset rounded-[24px] p-3.5 inline-block mb-5">
           <div class="w-60 h-60 sm:w-64 sm:h-64 rounded-[16px] overflow-hidden bg-white p-1.5">
             <img
+              id="qrModalImg"
               src="./assets/telegram-qr.webp"
               alt="Enlarged Telegram QR code for @WHOISASSIGNMENT"
               class="w-full h-full object-contain block"
@@ -619,7 +744,7 @@
           </div>
         </div>
 
-        <p class="text-xs leading-relaxed mb-5" style="color: var(--ink-secondary);">
+        <p id="qrModalDesc" class="text-xs leading-relaxed mb-5" style="color: var(--ink-secondary);">
           Point your phone camera or Telegram scanner at the code to start an enquiry.
         </p>
 
@@ -645,40 +770,46 @@
       const TELEGRAM_USER = "WHOISASSIGNMENT";
       const TELEGRAM_HANDLE = "@WHOISASSIGNMENT";
 
-      const PACKAGES = {
+      const DEADLINE_ISO = "2027-01-12T23:59:59+05:45";
+      const PRICE_START_ISO = "2026-12-16T00:00:00+05:45";
+      const WEEK_MS = 7 * 24 * 60 * 60 * 1000;
+      const STEP_INCREASE = 1000;
+
+      const BASE_PACKAGES = {
         "1": {
           num: "01",
           title: "Only Project",
-          price: "NPR 4,000"
+          basePrice: 5000
         },
         "2": {
           num: "02",
-          title: "Project + Report & Presentation",
-          price: "NPR 8,000"
+          title: "Project + Report",
+          basePrice: 7000
         },
         "3": {
           num: "03",
-          title: "Project + Report + Presentation + Web App",
-          price: "NPR 12,000"
+          title: "Project + Report + Web App + Presentation",
+          basePrice: 13000
         }
       };
 
       const COMPARE_ROWS = [
-        { label: "Real-world topic & dataset selection", p: [true, true, true] },
-        { label: "Data cleaning & preparation", p: [true, true, true] },
-        { label: "2 different ML models built & trained", p: [true, true, true] },
-        { label: "Clear accuracy scores & graphs", p: [true, true, true] },
+        { label: "Real-world topic & dataset (classification / regression)", p: [true, true, true] },
+        { label: "Data exploration, cleaning & preprocessing", p: [true, true, true] },
+        { label: "2 different ML models built & trained on same dataset", p: [true, true, true] },
+        { label: "Evaluation metrics, accuracy scores & graphs", p: [true, true, true] },
         { label: "Ready-to-run .ipynb notebook + Code PDF", p: [true, true, true] },
-        { label: "6-page academic report (Word + PDF)", p: [false, true, true] },
-        { label: "Ethics & limitations discussion", p: [false, true, true] },
+        { label: "6-page academic report (~2,000 words, Word + PDF)", p: [false, true, true] },
+        { label: "Critical analysis: effectiveness, ethics & limitations", p: [false, true, true] },
         { label: "UWE Bristol Harvard references", p: [false, true, true] },
-        { label: "PowerPoint slides (.pptx) with speaker notes", p: [false, true, true] },
-        { label: "Working web app for live predictions & model comparison", p: [false, false, true] },
+        { label: "Project integration in web app (live predictions & comparison)", p: [false, false, true] },
+        { label: "PowerPoint slides (.pptx) with easy speaker notes", p: [false, false, true] },
         { label: "1-on-1 live walkthrough for teacher Q&A", p: [false, false, true] },
-        { label: "Priority WhatsApp support (9848795482) until 12 Jan 2027", p: [false, false, true] }
+        { label: "Priority WhatsApp support (via QR) until 12 Jan 2027", p: [false, false, true] }
       ];
 
       let selectedId = "2";
+      let currentIncrement = 0;
       const appEl = document.getElementById("app");
       const noteInput = document.getElementById("noteInput");
       const dockNumber = document.getElementById("dockNumber");
@@ -693,9 +824,25 @@
       const compareView = document.getElementById("compareView");
       const compareBody = document.getElementById("compareBody");
 
+      const cdDays = document.getElementById("cdDays");
+      const cdHours = document.getElementById("cdHours");
+      const cdMins = document.getElementById("cdMins");
+      const cdSecs = document.getElementById("cdSecs");
+      const priceTierStatus = document.getElementById("priceTierStatus");
+      const nextHikeText = document.getElementById("nextHikeText");
+
+      function formatNpr(amount) {
+        return amount.toLocaleString("en-IN");
+      }
+
+      function getPackagePrice(pkgId) {
+        return BASE_PACKAGES[pkgId].basePrice + currentIncrement;
+      }
+
       function buildTelegramUrl(pkgId, extraNote) {
-        const pkg = PACKAGES[pkgId];
-        let msg = `Hi, I would like to enquire about Package ${pkg.num}: ${pkg.title} (${pkg.price}) for my Machine Learning assignment.`;
+        const pkg = BASE_PACKAGES[pkgId];
+        const priceLabel = `NPR ${formatNpr(getPackagePrice(pkgId))}`;
+        let msg = `Hi, I would like to enquire about Package ${pkg.num}: ${pkg.title} (${priceLabel}) for my Machine Learning assignment.`;
         const cleaned = (extraNote || "").trim();
         if (cleaned) {
           msg += `\nNote: ${cleaned}`;
@@ -709,13 +856,77 @@
           const id = anchor.getAttribute("data-card-tg");
           anchor.href = buildTelegramUrl(id, note);
         });
-        const active = PACKAGES[selectedId];
+        const active = BASE_PACKAGES[selectedId];
         dockNumber.textContent = active.num;
         dockTitle.textContent = active.title;
-        dockPrice.textContent = active.price;
+        dockPrice.textContent = `NPR ${formatNpr(getPackagePrice(selectedId))}`;
         const activeUrl = buildTelegramUrl(selectedId, note);
         dockTgBtn.href = activeUrl;
         modalTgBtn.href = activeUrl;
+      }
+
+      function updatePricingAndCountdown() {
+        const now = Date.now();
+        const deadlineMs = new Date(DEADLINE_ISO).getTime();
+        const startMs = new Date(PRICE_START_ISO).getTime();
+
+        const diff = Math.max(0, deadlineMs - now);
+        const days = Math.floor(diff / (24 * 60 * 60 * 1000));
+        const hours = Math.floor((diff / (60 * 60 * 1000)) % 24);
+        const mins = Math.floor((diff / (60 * 1000)) % 60);
+        const secs = Math.floor((diff / 1000) % 60);
+
+        cdDays.textContent = String(days).padStart(2, "0");
+        cdHours.textContent = String(hours).padStart(2, "0");
+        cdMins.textContent = String(mins).padStart(2, "0");
+        cdSecs.textContent = String(secs).padStart(2, "0");
+
+        const elapsed = Math.max(0, Math.min(now, deadlineMs) - startMs);
+        const weeksElapsed = Math.floor(elapsed / WEEK_MS);
+        const nextIncrement = weeksElapsed * STEP_INCREASE;
+        const priceChanged = nextIncrement !== currentIncrement;
+        currentIncrement = nextIncrement;
+
+        ["1", "2", "3"].forEach((id) => {
+          const total = getPackagePrice(id);
+          const formatted = formatNpr(total);
+          const cardPriceEl = document.getElementById(`pkg${id}Price`);
+          const cmpPriceEl = document.getElementById(`cmp${id}Price`);
+          const subEl = document.getElementById(`pkg${id}Sub`);
+          if (cardPriceEl) cardPriceEl.textContent = formatted;
+          if (cmpPriceEl) cmpPriceEl.textContent = `NPR ${formatted}`;
+          if (subEl) {
+            if (currentIncrement > 0) {
+              subEl.textContent = `Base NPR ${formatNpr(BASE_PACKAGES[id].basePrice)} + NPR ${formatNpr(currentIncrement)} weekly increase`;
+              subEl.classList.remove("hidden");
+            } else {
+              subEl.classList.add("hidden");
+            }
+          }
+        });
+
+        if (currentIncrement > 0) {
+          priceTierStatus.innerHTML = `Week ${weeksElapsed + 1} rate active (<span class="font-semibold" style="color: var(--accent);">+NPR ${formatNpr(currentIncrement)}</span> applied) · +NPR 1,000 every 7 days.`;
+        } else {
+          priceTierStatus.innerHTML = `Base rate active · Every 7 days, all packages increase by <span class="font-semibold" style="color: var(--accent);">NPR 1,000</span>.`;
+        }
+
+        const nextHikeMs = startMs + (weeksElapsed + 1) * WEEK_MS;
+        if (diff === 0) {
+          nextHikeText.textContent = "Submission deadline reached";
+        } else if (nextHikeMs >= deadlineMs) {
+          nextHikeText.textContent = "Final week rate before submission";
+        } else {
+          const untilHike = Math.max(0, nextHikeMs - now);
+          const hDays = Math.floor(untilHike / (24 * 60 * 60 * 1000));
+          const hHours = Math.floor((untilHike / (60 * 60 * 1000)) % 24);
+          const hMins = Math.floor((untilHike / (60 * 1000)) % 60);
+          nextHikeText.textContent = `Next +NPR 1,000 increase in ${hDays}d ${hHours}h ${hMins}m`;
+        }
+
+        if (priceChanged) {
+          refreshLinks();
+        }
       }
 
       function selectPackage(pkgId) {
@@ -823,10 +1034,54 @@
       // QR Modal Controls
       const qrModal = document.getElementById("qrModal");
       const openQrModalBtn = document.getElementById("openQrModalBtn");
-      const inlineQrBtn = document.getElementById("inlineQrBtn");
       const closeQrModalBtn = document.getElementById("closeQrModalBtn");
+      const qrModalKicker = document.getElementById("qrModalKicker");
+      const qrModalTitle = document.getElementById("qrModalTitle");
+      const qrModalImg = document.getElementById("qrModalImg");
+      const qrModalDesc = document.getElementById("qrModalDesc");
+      const qrTabBtns = document.querySelectorAll(".qr-tab-btn");
 
-      function openQrModal() {
+      const QR_CHANNELS = {
+        telegram: {
+          kicker: "Telegram Enquiry",
+          title: "@WHOISASSIGNMENT",
+          src: "./assets/telegram-qr.webp",
+          alt: "Enlarged Telegram QR code for @WHOISASSIGNMENT",
+          desc: "Point your phone camera or Telegram scanner at the code to start an enquiry.",
+          showTgBtn: true
+        },
+        whatsapp: {
+          kicker: "WhatsApp Business",
+          title: "Assignments",
+          src: "./assets/whatsapp-qr.webp",
+          alt: "Enlarged WhatsApp Business QR code for Assignments",
+          desc: "Scan this code with your phone camera or WhatsApp to start a chat.",
+          showTgBtn: false
+        }
+      };
+
+      function setQrChannel(channel) {
+        const cfg = QR_CHANNELS[channel] || QR_CHANNELS.telegram;
+        qrModalKicker.textContent = cfg.kicker;
+        qrModalTitle.textContent = cfg.title;
+        qrModalImg.src = cfg.src;
+        qrModalImg.alt = cfg.alt;
+        qrModalDesc.textContent = cfg.desc;
+        modalTgBtn.classList.toggle("hidden", !cfg.showTgBtn);
+        qrTabBtns.forEach((btn) => {
+          const active = btn.getAttribute("data-qr-tab") === channel;
+          if (active) {
+            btn.classList.add("neu-raised-sm");
+            btn.style.color = "var(--accent)";
+          } else {
+            btn.classList.remove("neu-raised-sm");
+            btn.style.color = "var(--ink-muted)";
+          }
+        });
+      }
+
+      function openQrModal(channel = "telegram") {
+        setQrChannel(channel);
         qrModal.classList.remove("hidden");
         qrModal.classList.add("flex");
         closeQrModalBtn.focus();
@@ -837,8 +1092,18 @@
         qrModal.classList.remove("flex");
       }
 
-      openQrModalBtn.addEventListener("click", openQrModal);
-      inlineQrBtn.addEventListener("click", openQrModal);
+      openQrModalBtn.addEventListener("click", () => openQrModal("telegram"));
+      document.querySelectorAll("[data-open-qr]").forEach((el) => {
+        el.addEventListener("click", (e) => {
+          e.stopPropagation();
+          openQrModal(el.getAttribute("data-open-qr"));
+        });
+      });
+      qrTabBtns.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          setQrChannel(btn.getAttribute("data-qr-tab"));
+        });
+      });
       closeQrModalBtn.addEventListener("click", closeQrModal);
       qrModal.addEventListener("click", (e) => {
         if (e.target === qrModal) closeQrModal();
@@ -867,7 +1132,9 @@
       });
 
       renderCompareTable();
+      updatePricingAndCountdown();
       selectPackage(selectedId);
+      setInterval(updatePricingAndCountdown, 1000);
     })();
   </script>
 </body>

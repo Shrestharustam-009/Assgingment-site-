@@ -3,13 +3,15 @@
 A clean, tactile Neumorphism landing page for Machine Learning assignment packages with custom studio visuals, side-by-side comparison view, light/dark clay toggle, and direct Telegram enquiry (`@WHOISASSIGNMENT` + scannable QR code).
 
 ## Packages
-1. **Only Project (NPR 4,000)** — Real-world topic & dataset, data cleaning & preparation, 2 trained ML models, accuracy scores & graphs, runnable `.ipynb` notebook with simple explanations + Code PDF.
-2. **Project + Report & Presentation (NPR 8,000)** — Everything in Package 1 + 6-page report in clear academic English (Word + PDF), ethics/limits discussion, UWE Bristol Harvard references, and `.pptx` slides with easy speaker notes.
-3. **Project + Report + Presentation + Web App (NPR 12,000)** — Everything in Package 2 + working website for live predictions & side-by-side model comparison, 1-on-1 live walkthrough, and priority WhatsApp support (`9848795482`) until 12 Jan 2027.
+Base prices starting **16 Dec 2026** (all packages increase by **NPR 1,000 every 7 days** until the **12 Jan 2027, 23:59 NPT** submission deadline):
+
+1. **Only Project — Basic Package (NPR 5,000)** — Real-world topic & dataset (classification/regression), data exploration & preprocessing, 2 trained ML models, evaluation metrics & graphs, runnable `.ipynb` notebook with Markdown explanations + Code PDF.
+2. **Project + Report (NPR 7,000)** — Everything in Package 1 + 6-page report (~2,000 words) in clear academic English (Word + PDF), critical analysis (ethics/limitations), and UWE Bristol Harvard references *(presentation not included)*.
+3. **Project + Report + Web App + Presentation (NPR 13,000)** — Everything in Package 2 + project integration in a working web app for live predictions & model comparison, `.pptx` presentation slides with easy speaker notes, 1-on-1 live walkthrough, and priority WhatsApp support (via WhatsApp QR) until 12 Jan 2027.
 
 ## Enquiries
-- **Telegram**: [@WHOISASSIGNMENT](https://t.me/WHOISASSIGNMENT) (or scan the QR code on the page)
-- **Priority WhatsApp Support (Package 3)**: `+977 9848795482`
+- **Telegram**: [@WHOISASSIGNMENT](https://t.me/WHOISASSIGNMENT) (or scan the Telegram QR code on the page)
+- **Priority WhatsApp Support (Package 3)**: Scan the **Assignments** WhatsApp Business QR code on the page (`assets/whatsapp-qr.webp`)
 
 ## Deployment
 Zero build step required — all CSS is pre-compiled into `styles.css` and all images are local WebP files in `assets/`.
