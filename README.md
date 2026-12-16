@@ -1,6 +1,6 @@
 # Machine Learning Assignment Packages
 
-A clean, tactile Neumorphism landing page for Machine Learning assignment packages with custom studio visuals, side-by-side comparison view, light/dark clay toggle, and direct Telegram enquiry (`@WHOISASSIGNMENT` + scannable QR code).
+A clean, tactile Neumorphism landing page for Machine Learning assignment packages with custom studio visuals, side-by-side comparison view, light/dark clay toggle, and direct WhatsApp Business enquiry (`Assignments` + scannable QR code).
 
 ## Packages
 Base prices starting **16 Dec 2026** (all packages increase by **NPR 1,000 every 7 days** until the **12 Jan 2027, 23:59 NPT** submission deadline):
@@ -10,8 +10,7 @@ Base prices starting **16 Dec 2026** (all packages increase by **NPR 1,000 every
 3. **Project + Report + Web App + Presentation (NPR 13,000)** — Everything in Package 2 + project integration in a working web app for live predictions & model comparison, `.pptx` presentation slides with easy speaker notes, 1-on-1 live walkthrough, and priority WhatsApp support (via WhatsApp QR) until 12 Jan 2027.
 
 ## Enquiries
-- **Telegram**: [@WHOISASSIGNMENT](https://t.me/WHOISASSIGNMENT) (or scan the Telegram QR code on the page)
-- **Priority WhatsApp Support (Package 3)**: Scan the **Assignments** WhatsApp Business QR code on the page (`assets/whatsapp-qr.webp`)
+- **WhatsApp Business**: [Assignments](https://wa.me/message/7S2QOD6ZC7F2K1) (or scan `assets/whatsapp-qr.webp` on the page)
 
 ## Deployment
 Zero build step required — all CSS is pre-compiled into `styles.css` and all images are local WebP files in `assets/`.
